@@ -34,3 +34,15 @@ Welcome to the Starfish wiki!
 ## 他山之石
 
 thrift 协议
+
+## 字节
+ASCII码：一个英文字母（不分大小写）占一个字节的空间
+### 回车、换行、空格的ASCII码值
+> * 回车，ASCII码13
+> * 换行，ASCII码10
+> * 空格，ASCII码32
+```
+Return   =   CR   =   13   =   '\x0d'
+NewLine   =   LF   =   10   =   '\x0a'
+```
+
