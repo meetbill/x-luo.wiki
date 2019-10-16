@@ -35,7 +35,7 @@ Welcome to the Starfish wiki!
 
 thrift 协议
 ### 网络库
-[handy](https://github.com/yedf/handy) (C)
+[handy](https://github.com/yedf/handy) (C++)
 
 ## 字节
 ASCII码：一个英文字母（不分大小写）占一个字节的空间
