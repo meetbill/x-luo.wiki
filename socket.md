@@ -65,6 +65,13 @@ d、限制每次传输的数据大小
 # socket.AF_INET 用于服务器与服务器之间的网络通信 （网络连接，ipv4)
 # socket.SOCK_STREAM 用于基于 TCP 的流式 socket 通信 (TCP 连接）
 serversocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+默认的 socket 选项不够用的时候，就必须要使用 setsockopt 来调整。就是使用 setsockopt。
+serversocket.setsockopt(level,optname,value)
+有三个参数：
+level：选项定义的层次。支持 SOL_SOCKET(常用)、IPPROTO_TCP、IPPROTO_IP 和 IPPROTO_IPV6。
+optname：需设置的选项。
+value：设置选项的值。
 ```
 
 ## linux 非阻塞的 socket EAGAIN 的错误处理
