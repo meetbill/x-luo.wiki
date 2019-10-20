@@ -47,4 +47,7 @@ ASCII码：一个英文字母（不分大小写）占一个字节的空间
 Return   =   CR   =   13   =   '\x0d'
 NewLine   =   LF   =   10   =   '\x0a'
 ```
+## 传送门
+[OSI 7层模型](https://github.com/meetbill/x-luo/wiki/OSI)
+
 
