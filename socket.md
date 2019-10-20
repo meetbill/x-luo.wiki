@@ -1,14 +1,26 @@
-## socket
-
-
+## socket 模块
 <!-- vim-markdown-toc GFM -->
 
+* [socket 模块](#socket-模块)
 * [创建套接字 socket 函数的详解](#创建套接字-socket-函数的详解)
 * [linux 非阻塞的 socket EAGAIN 的错误处理](#linux-非阻塞的-socket-eagain-的错误处理)
     * [发送时](#发送时)
     * [接收时](#接收时)
 
 <!-- vim-markdown-toc -->
+
+## socket 模块
+
+翻译过来称为套接字
+
+是对底层的 TCP   IP    UDP 等网络协议进行封装
+
+使得上层的应用程序开发者，不用直接接触这复杂，丑陋的协议
+
+对于程序员而言，它就是一个封装好的模块！
+
+要完成网络通讯，只需要使用系统提供的 socket 模块就行
+
 
 ## 创建套接字 socket 函数的详解
 
@@ -69,7 +81,7 @@ serversocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 默认的 socket 选项不够用的时候，就必须要使用 setsockopt 来调整。就是使用 setsockopt。
 serversocket.setsockopt(level,optname,value)
 有三个参数：
-level：选项定义的层次。支持 SOL_SOCKET(常用)、IPPROTO_TCP、IPPROTO_IP 和 IPPROTO_IPV6。
+level：选项定义的层次。支持 SOL_SOCKET（常用）、IPPROTO_TCP、IPPROTO_IP 和 IPPROTO_IPV6。
 optname：需设置的选项。
 value：设置选项的值。
 ```
@@ -95,3 +107,4 @@ value：设置选项的值。
 　　另外，如果出现 EINTR 即 errno 为 4，错误描述 Interrupted system call，操作也应该继续。
 
 　　最后，如果 recv 的返回值为 0，那表明对方已将连接断开，我们的接收操作也应该结束。
+
