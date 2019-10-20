@@ -48,6 +48,8 @@ Return   =   CR   =   13   =   '\x0d'
 NewLine   =   LF   =   10   =   '\x0a'
 ```
 ## 传送门
-[OSI 7层模型](https://github.com/meetbill/x-luo/wiki/OSI)
+* [OSI 7层模型](https://github.com/meetbill/x-luo/wiki/OSI)
+* [自定义协议](https://github.com/meetbill/x-luo/wiki/XNET)
+* [socket 模块](https://github.com/meetbill/x-luo/wiki/socket)
 
 
